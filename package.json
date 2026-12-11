@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@opennextjs/cloudflare": "^1.19.8",
-    "next": "16.2.5",
+    "next": "16.4.5",
     "react": "^19.1.7",
     "react-dom": "^19.1.7"
   },
